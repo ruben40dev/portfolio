@@ -53,9 +53,9 @@ export const PROJECTS: PortfolioProject[] = [
     year: '2026',
     featured: true,
     summary:
-      'Motor de recomendación interactivo de videojuegos con estética Obsidian Studio, test rápido con atajos de teclado sobre 300 títulos de Steam, catálogo completo explorable, visor 3D Coverflow y póster PNG/PDF.',
+      'Motor de recomendación interactivo de videojuegos con estética Obsidian Studio, test rápido de 6 pasos sobre +400 títulos de Steam, catálogo completo explorable, visor 3D Coverflow y póster PNG/PDF.',
     description:
-      'Aplicación web interactiva diseñada con estética Obsidian Studio: portada asimétrica con escaparate vertical en bucle descendente, cursor circular de seguimiento suave, catálogo completo de 300 títulos filtrable y cuestionario de 6 decisiones navegable por teclado con iluminación ambiental dinámica.',
+      'Aplicación web interactiva diseñada con estética Obsidian Studio: portada asimétrica con escaparate vertical en bucle descendente, cursor circular de seguimiento suave, catálogo completo de +400 títulos filtrable y cuestionario de 6 pasos con calibración animada e iluminación ambiental dinámica.',
     image: '/projects/what-do-i-play-now.jpg',
     liveUrl: 'https://what-do-i-play-now.vercel.app',
     repoUrl: 'https://github.com/ruben40dev/what-do-i-play-now',
@@ -68,7 +68,7 @@ export const PROJECTS: PortfolioProject[] = [
       'Canvas PNG',
     ],
     highlights: [
-      'Algoritmo determinista de afinidad calibrada sobre 300 títulos reales verificados de Steam',
+      'Algoritmo determinista de afinidad calibrada sobre +400 títulos reales verificados de Steam',
       'Catálogo completo explorable con búsqueda instantánea, filtros y lista persistente en localStorage',
       'Visor 3D Coverflow, portada en bucle descendente y cursor circular fluido con Motion/RAF',
       'Exportación del Top 5 en póster PNG HD (Canvas), ficha PDF imprimible y texto',
