@@ -16,6 +16,37 @@ export interface PortfolioProject {
 // Para añadir nuevos proyectos al portfolio, simplemente agrega un nuevo objeto a este array
 export const PROJECTS: PortfolioProject[] = [
   {
+    id: 'de-word-a-scorm',
+    title: 'De Word a SCORM',
+    category: 'EdTech · Conversor & Emulador Moodle',
+    year: '2026',
+    featured: true,
+    summary:
+      'Creada a partir de mi experiencia en E-Learning, donde pasar temarios de Word a SCORM era muy tedioso y los editores existentes resultaban toscos: estudio visual estilo Google Docs con emulador Moodle en vivo.',
+    description:
+      'Nació de un problema real en mi anterior trabajo como creador de contenidos E-Learning: convertir manuales y temarios de Word a SCORM era lento y repetitivo, y los pocos editores SCORM disponibles eran toscos y difíciles de usar. De Word a SCORM transforma el flujo completo en un estudio visual 100% client-side con edición continua tipo Word/Docs, conversión a recursos interactivos (carrusel, acordeón, pestañas, flashcards, quizzes), importación de temas .css/.zip descargados y emulación real de Moodle (Boost, Classic y App móvil) antes de exportar el .zip.',
+    image: '/projects/de-word-a-scorm.jpg',
+    liveUrl: 'https://ruben40dev.github.io/de-word-a-scorm/',
+    repoUrl: 'https://github.com/ruben40dev/de-word-a-scorm',
+    stack: [
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+      'Motion',
+      'Vite',
+      'Mammoth',
+      'JSZip',
+      'DOMPurify',
+      'SCORM 1.2 / 2004',
+    ],
+    highlights: [
+      'Originada en producción E-Learning para reemplazar editores SCORM toscos por un flujo ágil .docx / .zip → Moodle',
+      'Editor continuo estilo Word/Google Docs con barra flotante, tablas editables, Ctrl+F global e historial Undo/Redo',
+      'Emulador Moodle en vivo (Boost, Classic y Móvil 390px) con consola LMS real (cmi.core/suspend_data) e inspector .zip',
+      'Auditoría pre-Moodle con correcciones en 1 clic y 9 suites automatizadas de integridad XML, CSS y límite 4096 B',
+    ],
+  },
+  {
     id: 'atelier-cacao',
     title: 'Atelier Cacao',
     category: 'E-Commerce Full-Stack',

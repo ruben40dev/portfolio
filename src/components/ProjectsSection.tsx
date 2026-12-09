@@ -38,7 +38,7 @@ export function ProjectsSection() {
         </h2>
       </motion.div>
 
-      <div className="mt-5 grid items-start gap-5 md:grid-cols-2">
+      <div className="mt-5 grid items-start gap-5 md:grid-cols-2 lg:grid-cols-3">
         {PROJECTS.map((project, idx) => {
           const isExpanded = selectedProjectId === project.id
           return (
@@ -182,7 +182,7 @@ export function ProjectsSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.15 }}
           transition={{ duration: 1.05, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-          className="flex flex-col justify-between gap-4 rounded-[2rem] border border-dashed border-white/15 bg-[#0E1018]/55 px-5 py-3.5 backdrop-blur-sm sm:flex-row sm:items-center md:col-span-2"
+          className="flex flex-col justify-between gap-4 rounded-[2rem] border border-dashed border-white/15 bg-[#0E1018]/55 px-5 py-3.5 backdrop-blur-sm sm:flex-row sm:items-center md:col-span-2 lg:col-span-3"
         >
           <div className="flex items-start gap-3.5">
             <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl border border-white/10 bg-white/5 text-zinc-400">
