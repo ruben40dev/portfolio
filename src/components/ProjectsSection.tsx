@@ -52,7 +52,7 @@ export function ProjectsSection() {
                 delay: 0.12 + idx * 0.16,
                 ease: [0.16, 1, 0.3, 1],
               }}
-              className={`group overflow-hidden rounded-[2rem] border backdrop-blur-sm transition-all duration-500 ${
+              className={`group overflow-hidden rounded-[2rem] border backdrop-blur-sm transition-[border-color,background-color,box-shadow] duration-500 ${
                 isExpanded
                   ? 'border-indigo-400/50 bg-[#121520]/90 shadow-[0_24px_60px_rgba(79,70,229,0.16)]'
                   : 'border-white/10 bg-[#11131C]/80 hover:border-white/25'
